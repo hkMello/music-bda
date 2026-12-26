@@ -1,4 +1,4 @@
--- Palco e Ensaio: cole tudo no SQL Editor do Supabase e clique em Run (uma vez)
+-- MusicB: cole tudo no SQL Editor do Supabase e clique em Run (uma vez)
 create table bands (
   id uuid primary key default gen_random_uuid(),
   name text not null check (char_length(name) between 1 and 60),
